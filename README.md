@@ -1,5 +1,4 @@
                       Mobile Sales Analysis Dashboard 
-
 1. Project Overview:
 The Mobile Sales Analysis Dashboard is an interactive Business Intelligence project developed using Microsoft Power BI. It provides a comprehensive analysis of mobile sales performance, enabling users to monitor key business metrics, evaluate sales trends, and compare performance across brands, mobile models, cities, and payment methods.
 
