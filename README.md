@@ -1,17 +1,17 @@
-                      #= Mobile Sales Analysis Dashboard 
- ##= 1. Project Overview:
+                      ## Mobile Sales Analysis Dashboard 
+ ## 1.Project Overview:
 The Mobile Sales Analysis Dashboard is an interactive Business Intelligence project developed using Microsoft Power BI. It provides a comprehensive analysis of mobile sales performance, enabling users to monitor key business metrics, evaluate sales trends, and compare performance across brands, mobile models, cities, and payment methods.
 
-##= 2. Problem Statement:
+## 2.Problem Statement:
 Businesses dealing with mobile sales need an effective way to monitor sales performance, identify high-performing products, evaluate customer preferences, and track business growth. Manual analysis makes it difficult to identify trends and compare performance across different time periods. This project addresses these challenges through an interactive Power BI dashboard that transforms sales data into meaningful business insights.
 
-##= 3. Tools and Technologies Used:
+## 3. Tools and Technologies Used:
 - Microsoft Power BI – Dashboard Development and Data Visualization
 - Power Query – Data Cleaning and Transformation
 - DAX – Measures and Time Intelligence Calculations
 - Microsoft Excel – Data Source and Data Preparation
 
-##= 4. Project Objectives:
+## 4. Project Objectives:
 - Analyze overall mobile sales performance.
 - Monitor key performance indicators (KPIs).
 - Evaluate brand-wise and model-wise sales performance.
@@ -21,13 +21,13 @@ Businesses dealing with mobile sales need an effective way to monitor sales perf
 - Track Month-to-Date (MTD) sales performance.
 - Provide meaningful insights to support business decision-making.
 
-##= 5. Key Performance Indicators (KPIs):
+## 5. Key Performance Indicators (KPIs):
 - Total Sales: 769M
 - Total Quantity: 19K
 - Total Transactions: 4K
 - Average Price: 40.11K
 
-##= 6. Dashboard Features:
+## 6. Dashboard Features:
 
 Page 1: Mobile Sales Dashboard:
 - Interactive KPI Cards for business performance monitoring.
@@ -54,7 +54,7 @@ Page 3: Month-to-Date (MTD) Report:
 - Interactive KPI Cards.
 - Monthly Sales Monitoring.
 
-##= 7. Key Business Insights:
+## 7. Key Business Insights:
 - Apple recorded the highest sales among the three brands displayed in the brand comparison.
 - iPhone SE achieved the highest sales among the three mobile models displayed.
 - July recorded the highest monthly quantity in the annual quantity trend.
@@ -63,5 +63,5 @@ Page 3: Month-to-Date (MTD) Report:
 - Year-over-year comparison helps evaluate changes in monthly and daily sales performance.
 - MTD reporting provides a view of cumulative sales progress throughout the month.
 
- ##= 8. Conclusion:
+ ## 8. Conclusion:
 The Mobile Sales Analysis Dashboard demonstrates the practical application of Power BI in Business Intelligence and data analytics. It transforms raw sales data into interactive visual reports, helping users monitor business performance, identify sales trends, compare historical performance, and gain meaningful insights. This project strengthened practical understanding of data transformation, DAX calculations, KPI development, and interactive dashboard creation.
